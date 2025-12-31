@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "BDPlaza",
+    "tagline": "Bangladesh's Trusted E-Marketplace"
+  },
+  "hero": {
+    "slides": [
+      {
+        "id": "slide1",
+        "src": "https://slidemodel.com/wp-content/uploads/60560-01-e-commerce-powerpoint-template-16x9-1-870x489.jpg",
+        "alt": "E-commerce presentation template"
+      },
+      {
+        "id": "slide2",
+        "src": "https://cdn.bdstall.com/static-image/bdstall-seller-20240829.jpg",
+        "alt": "Book your online stall"
+      }
+    ]
+  },
+  "payments": {
+    "items": [
+      { "id": "visa", "label": "Visa" },
+      { "id": "mastercard", "label": "Mastercard" },
+      { "id": "bkash", "label": "bKash" }
+    ]
+  }
+}
