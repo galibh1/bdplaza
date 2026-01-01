@@ -26,8 +26,8 @@
       "sprinklerHeadUpright80": "https://i.postimg.cc/053D2TPD/Sprinkler-Head-Upright.jpg"
     },
     "firefightingAccessories": {
-      "handGloves": "https://i.postimg.cc/jqWvXQjj/Exit-Light.jpg",
-      "exitLight": "https://i.postimg.cc/9MkR093S/Hand-Gloves.jpg"
+      "handGloves": "https://i.postimg.cc/9MkR093S/Hand-Gloves.jpg",
+      "exitLight": "https://i.postimg.cc/jqWvXQjj/Exit-Light.jpg"
     },
     "ventilation": {
       "industrialBlower": "https://i.postimg.cc/hj0n3Ws7/Industrial-Blower.jpg",
@@ -35,6 +35,34 @@
       "exhaustFan28": "https://i.postimg.cc/J4vfxzmm/exhaust-fan-28.jpg",
       "exhaustFan30": "https://i.postimg.cc/Jnpgk1P8/exhaust-fan-36.jpg",
       "exhaustFan32": "https://i.postimg.cc/X7RPF1KR/exhaust-fan-40.jpg"
+    },
+    "firefightingSystem": {
+      "product1": "https://i.postimg.cc/vBtZpSM2/Evaporative-Cooler.jpg",
+      "product2": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg",
+      "product3": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product4": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product5": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg"
+    },
+    "firefightingExtinguisher": {
+      "product1": "https://i.postimg.cc/vBtZpSM2/Evaporative-Cooler.jpg",
+      "product2": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg",
+      "product3": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product4": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product5": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg"
+    },
+    "fireProtection": {
+      "product1": "https://i.postimg.cc/vBtZpSM2/Evaporative-Cooler.jpg",
+      "product2": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg",
+      "product3": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product4": "https://i.postimg.cc/C5KS9hcj/Evaporative-Cooler-25.jpg",
+      "product5": "https://i.postimg.cc/g0vzZBw4/Evaporative-Cooler-30.jpg"
+    },
+    "firefightingDetection": {
+      "product1": "https://i.postimg.cc/hj0n3Ws7/Industrial-Blower.jpg",
+      "product2": "https://i.postimg.cc/8CRgjQq3/exhaust-fan-24.avif",
+      "product3": "https://i.postimg.cc/J4vfxzmm/exhaust-fan-28.jpg",
+      "product4": "https://i.postimg.cc/Jnpgk1P8/exhaust-fan-36.jpg",
+      "product5": "https://i.postimg.cc/X7RPF1KR/exhaust-fan-40.jpg"
     }
   },
   "payments": {

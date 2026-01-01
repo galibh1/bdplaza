@@ -8,8 +8,8 @@ export type ProductCardData = {
   price: string;
   imageSrc: string;
   originalPrice?: string;
-  discountBadge?: string; // e.g. "-1%"
-  saveText?: string; // e.g. "Save ৳ 5.50"
+  discountBadge?: string; 
+  saveText?: string; 
 };
 
 function HeartIcon({ className = "" }: { className?: string }) {

@@ -116,39 +116,42 @@ export function PopularCategories() {
   return (
     <section className="mt-10">
       <Container>
-        <div className="flex items-end justify-between gap-4">
+        {/* match live: big heading + green underline, button right */}
+        <div className="flex items-start justify-between gap-6">
           <div>
-            <h2 className="text-3xl font-black text-slate-900">Popular Categories</h2>
-            <p className="mt-1 text-sm text-slate-500">Explore our trending collections</p>
+            <h2 className="text-[42px] font-black tracking-tight text-slate-900">Popular Categories</h2>
+            <p className="mt-2 text-sm text-slate-500">Explore our trending collections</p>
+            <div className="mt-4 h-1 w-16 rounded bg-green-600" />
           </div>
+
           <Link
             to="/shop"
-            className="hidden rounded-lg bg-green-600 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-green-200/60 hover:bg-green-700 sm:inline-flex"
+            className="mt-4 hidden shrink-0 items-center rounded-lg bg-green-600 px-7 py-3 text-sm font-semibold text-white shadow-md shadow-green-200/60 hover:bg-green-700 md:inline-flex"
           >
             All Categories →
           </Link>
         </div>
 
-        <div className="mt-8">
-          <div className="-mx-4 overflow-x-auto px-4">
-            <div className="grid min-w-[880px] grid-cols-9 gap-6 pb-2">
-              {categories.map((c) => (
-                <Link
-                  key={c.name}
-                  to={c.to}
-                  className="group rounded-2xl bg-white p-6 text-center shadow-sm ring-1 ring-black/5 transition hover:shadow-md"
-                >
-                  <div className="mx-auto grid h-16 w-16 place-items-center text-slate-900">{c.icon}</div>
-                  <div className="mt-3 whitespace-pre-line text-base font-semibold text-slate-800">{c.name}</div>
-                </Link>
-              ))}
-            </div>
+        {/* match live: horizontal scroll row */}
+        <div className="mt-8 -mx-4 overflow-x-auto px-4">
+          <div className="flex min-w-max gap-6 pb-3">
+            {categories.map((c) => (
+              <Link
+                key={c.name}
+                to={c.to}
+                className="w-[180px] rounded-2xl bg-white p-6 text-center shadow-md shadow-black/5 ring-1 ring-black/5 transition hover:shadow-lg"
+              >
+                <div className="mx-auto grid h-16 w-16 place-items-center text-slate-900">{c.icon}</div>
+                <div className="mt-3 whitespace-pre-line text-base font-semibold text-slate-800">{c.name}</div>
+              </Link>
+            ))}
           </div>
         </div>
 
-        <div className="mt-4 sm:hidden">
-          <Link to="/shop" className="inline-flex rounded-lg bg-green-600 px-5 py-3 text-sm font-semibold text-white">
-            View All Categories →
+        {/* mobile button */}
+        <div className="mt-4 md:hidden">
+          <Link to="/shop" className="inline-flex rounded-lg bg-green-600 px-6 py-3 text-sm font-semibold text-white">
+            All Categories →
           </Link>
         </div>
       </Container>

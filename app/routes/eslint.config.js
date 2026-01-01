@@ -15,10 +15,10 @@ export default [
       tailwindcss: tailwind,
     },
     rules: {
-      // React
+     
       "react/react-in-jsx-scope": "off",
 
-      // Tailwind — TURN OFF noisy suggestions
+      
       "tailwindcss/suggestCanonicalClasses": "off",
       "tailwindcss/classnames-order": "off",
       "tailwindcss/enforces-shorthand": "off",
